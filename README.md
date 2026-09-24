@@ -1,24 +1,27 @@
-### ¡Hola! 👋 Soy Guillermo Fernández
+### Hi 👋 I'm Guillermo Fernández
 
-Vengo del soporte IT y hace un año y medio me metí de lleno en **automatización con IA**: N8N, bases de datos, orquestación de agentes LLM.
+Founder of **Cookie IA** in Córdoba, Argentina. I build automation and AI agent systems that run every day for real businesses: WhatsApp appointment flows, reminders and patient follow-up for dental clinics, dashboards, and a team of AI agents on 3 machines that hand work to each other on their own.
 
-🔧 Lidero la automatización end-to-end de un ecosistema real en producción — 50+ workflows, WhatsApp, Calendar, bases de datos — y estoy construyendo **Cookie IA**, mi agencia de automatización (N8N, NocoDB, orquestación multiagente).
-
----
-
-### 🧬 Proyecto destacado — Motor Evolutivo
-
-Un protocolo para que los prompts de un agente LLM aprendan de sus propias sesiones de trabajo — sin dataset, sin reentrenar, solo reflexión estructurada + aprobación humana. 9 mutaciones reales aprobadas en 3 semanas de uso en producción.
-
-**[→ github.com/Guille512/motor-evolutivo](https://github.com/Guille512/motor-evolutivo)**
+Unusual path: 8+ years in sales and customer service → IT support → automation with AI.
 
 ---
 
-### 💼 Abierto a propuestas laborales
+### Open source
 
-IT / automatización / IA aplicada. Full-time, aprendizaje rápido, orientación a resolver problemas.
+| Project | What it does |
+|---|---|
+| 🔁 **[issue-relay](https://github.com/Guille512/issue-relay)** | Your AI agents, on your own machines, hand work to each other through GitHub Issues (`/ask` · `/handoff` · `/return`), with a spend brake so they can't loop and burn your credit. |
+| 🧬 **[motor-evolutivo](https://github.com/Guille512/motor-evolutivo)** | A markdown protocol that makes your AI agent improve its own master prompt from real failures. 32 human-approved mutations in 15 weeks, each with the incident that caused it. Installs as a Claude Code plugin in two commands. |
 
-### 📬 Contacto
+Both come from the same multi-agent setup running in production, and both publish their failures, not just their features.
+
+---
+
+### En español
+
+Fundador de **Cookie IA**: automatización y agentes de IA para negocios reales. Vengo de más de 8 años en ventas y atención al cliente, después soporte IT, y hoy construyo sistemas que funcionan todos los días en clínicas de Córdoba. Estoy abierto a nuevos proyectos y a sumarme a cosas grandes.
+
+### 📬 Contact
 
 - ✉️ [guillefernandez88@gmail.com](mailto:guillefernandez88@gmail.com)
 - 💬 [WhatsApp](https://wa.me/5493518134690)
