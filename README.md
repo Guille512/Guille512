@@ -1,27 +1,41 @@
-### Hi 👋 I'm Guillermo Fernández
+### Hola 👋 Soy Guillermo Fernández
 
-Founder of **Cookie IA** in Córdoba, Argentina. I build automation and AI agent systems that run every day for real businesses: WhatsApp appointment flows, reminders and patient follow-up for dental clinics, dashboards, and a team of AI agents on 3 machines that hand work to each other on their own.
+Especialista en **automatización con IA** en Córdoba, Argentina. Construyo sistemas que funcionan todos los días en negocios reales: turnos y recordatorios por WhatsApp para clínicas, CRM con IA, paneles y un equipo de agentes de IA que se pasan el trabajo entre ellos con revisión y controles de seguridad.
 
-Unusual path: 8+ years in sales and customer service → IT support → automation with AI.
+Vengo de **más de 10 años en ventas consultivas**: entiendo el negocio antes de automatizarlo.
 
 ---
 
-### Open source
+### 🚀 En producción
 
-| Project | What it does |
+| Proyecto | Qué es |
 |---|---|
-| 🔁 **[issue-relay](https://github.com/Guille512/issue-relay)** | Your AI agents, on your own machines, hand work to each other through GitHub Issues (`/ask` · `/handoff` · `/return`), with a spend brake so they can't loop and burn your credit. |
-| 🧬 **[motor-evolutivo](https://github.com/Guille512/motor-evolutivo)** | A markdown protocol that makes your AI agent improve its own master prompt from real failures. 32 human-approved mutations in 15 weeks, each with the incident that caused it. Installs as a Claude Code plugin in two commands. |
+| 🦷 **[NoaLink](https://noalink.cookie-flow.net)** · [demo del panel](https://demo.noalink.cookie-flow.net) | Sistema de gestión para consultorios: agenda, pacientes, presupuestos, cobros y recordatorios por WhatsApp. En uso en dos clínicas de Córdoba. |
+| 🤖 **Automatizaciones para pymes** | Más de 90 flujos en n8n: captación y seguimiento de clientes, recordatorios y alertas. (Código privado: tiene datos de clientes.) |
 
-Both come from the same multi-agent setup running in production, and both publish their failures, not just their features.
+### 🔓 Open source
+
+| Proyecto | Qué hace |
+|---|---|
+| 🧬 **[motor-evolutivo](https://github.com/Guille512/motor-evolutivo)** | Protocolo en markdown para que un agente de IA mejore sus propias instrucciones a partir de fallas reales, con aprobación humana. Se instala como plugin de Claude Code. |
+| 🔁 **[issue-relay](https://github.com/Guille512/issue-relay)** | Agentes de IA en tus propias máquinas que se pasan trabajo por GitHub Issues (`/ask` · `/handoff` · `/return`), con freno de gasto para que no entren en loop. |
 
 ---
 
-### En español
+### 🧰 Stack
 
-Fundador de **Cookie IA**: automatización y agentes de IA para negocios reales. Vengo de más de 8 años en ventas y atención al cliente, después soporte IT, y hoy construyo sistemas que funcionan todos los días en clínicas de Córdoba. Estoy abierto a nuevos proyectos y a sumarme a cosas grandes.
+**IA y agentes:** Claude Code · Codex · ChatGPT · Gemini · Groq · MCP
+**Automatización:** n8n · GoHighLevel · Webhooks · APIs REST · WhatsApp (Evolution API) · Telegram
+**Datos e infra:** Python · NocoDB · Git · Docker · Linux · Cloudflare
 
-### 📬 Contact
+---
 
+### In English
+
+AI automation specialist from Córdoba, Argentina, with 10+ years in consultative sales. I build systems that run every day for real businesses — WhatsApp scheduling and reminders for clinics, an AI-assisted CRM, and a team of AI agents that hand work to each other with review and safety guards. Open to remote roles.
+
+### 📬 Contacto
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/guillermo-fern%C3%A1ndez-3a393241)
 - ✉️ [guillefernandez88@gmail.com](mailto:guillefernandez88@gmail.com)
 - 💬 [WhatsApp](https://wa.me/5493518134690)
