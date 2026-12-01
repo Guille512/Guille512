@@ -36,6 +36,6 @@ AI automation specialist from Córdoba, Argentina, with 10+ years in consultativ
 
 ### 📬 Contacto
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/guillermo-fern%C3%A1ndez-3a393241)
+- 💼 [LinkedIn](https://www.linkedin.com/in/guillermo-fernandez-ventas)
 - ✉️ [guillefernandez88@gmail.com](mailto:guillefernandez88@gmail.com)
 - 💬 [WhatsApp](https://wa.me/5493518134690)
